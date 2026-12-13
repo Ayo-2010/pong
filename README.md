@@ -2,6 +2,14 @@
 
 A glowing CRT-style duel against a computer paddle, first to seven points.
 
+## Screenshots
+
+### Homepage
+![Homepage](./assets/screenshots/homepage.png)
+
+### Mobile view
+![Mobile view](./assets/screenshots/mobile.png)
+
 ## Features
 
 - Mouse, touch and keyboard paddle control
